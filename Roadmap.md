@@ -16,3 +16,9 @@ The app is meant to serve as an facilitator for those who want to organize a sec
 ## What are the relationships between users, gifts and gift giving sessions?
 ![secret_sant_db_diagram](https://github.com/mdwiltfong/secret-santa/assets/76107997/737e7574-f8ad-4119-8a01-64d4dcba05fe)
 
+## Technology Stack
+
+1. Vite (React + TS) on the FrontEnd
+2. Redux for state management
+3. Express + TS For the server
+4. PostgreSQL with Prisma as the ORM
