@@ -22,3 +22,9 @@ The app is meant to serve as an facilitator for those who want to organize a sec
 2. Redux for state management
 3. Express + TS For the server
 4. PostgreSQL with Prisma as the ORM
+
+## How to Contribute
+
+First, fork the repository. Afterwards, clone the fork into your local dev environment. You should then make a new branch that will contain all your suggested changes. Make commits to this branch. When the branch is ready to be merged, create a Pull Request to the `mdwiltfong/secret-santa`. 
+
+The PR will only be merged when the GH action passes all the tests and it's approved by a maintainer. 
