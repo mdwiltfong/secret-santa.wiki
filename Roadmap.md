@@ -54,7 +54,7 @@ The header contains meta data about the token. Such as the type of token, and ho
 
 ### How Secret Santa uses JWTs
 
-Users can register for an account at `/users/register`. This route requires an email, and password. Successful registrations will have return with an HTTP status of 200 and a cookie containing a token which will be needed to send requests to private resources. 
+Users can register for an account at `/auth/register`. This route requires an email, and password. Successful registrations will have return with an HTTP status of 200 and a cookie containing a token which will be needed to send requests to private resources. 
 
 The token is a JWT. It will have the following shape: 
 ```
@@ -66,7 +66,7 @@ The token is a JWT. It will have the following shape:
       gifts: userDetails.getGifts(),
     }
 ```
-In the event a user wants to login with a pre-existing account, they can do so through `/users/login`. By providing their username and password they will receive a cookie with the required token. 
+In the event a user wants to login with a pre-existing account, they can do so through `/auth/login`. By providing their username and password they will receive a cookie with the required token. 
 ## How to Contribute
 
 First, fork the repository. Afterwards, clone the fork into your local dev environment. You should then make a new branch that will contain all your suggested changes. Make commits to this branch. When the branch is ready to be merged, create a Pull Request to the `mdwiltfong/secret-santa`. 
