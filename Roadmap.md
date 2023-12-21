@@ -67,6 +67,10 @@ The token is a JWT. It will have the following shape:
     }
 ```
 In the event a user wants to login with a pre-existing account, they can do so through `/auth/login`. By providing their username and password they will receive a cookie with the required token. 
+
+When entering someones email to add them to a Session, an email from SendGrid will be sent to them with a URL containing a JWT token. This JWT token will authenticate them into the app when they click on it, but before they can interact with a Session they will need to finish setting up their account. Such as, providing their first name, last name, and password. Essentially the admin of a Session is initiating the onboarding of a user, while the user will have to finish. In the event that an admin of a Session is adding someone that already has an account, the JWT will contain this information in it, and the user can be bee-lined to the session when they click on it.
+
+
 ## How to Contribute
 
 First, fork the repository. Afterwards, clone the fork into your local dev environment. You should then make a new branch that will contain all your suggested changes. Make commits to this branch. When the branch is ready to be merged, create a Pull Request to the `mdwiltfong/secret-santa`. 
